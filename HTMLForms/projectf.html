@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning-Form</title>
+</head>
+<body>
+    <h1>University Registration Form</h1>
+    <p>Please fill out the form below to register.</p>
+    <hr>
+    <form>
+    <h2>Personal Details</h2>
+    <label for="name">First Name:</label>
+    <input type="text" placeholder="e.g., Arjun" id="name" name="name">
+    <br><br>
+    <label for="lname">Last Name:</label>
+    <input type="text" placeholder="e.g., Kumar" id="lname" name="lname">
+    <br><br>
+    <label for="date">Date of Birth:</label>
+    <input type="date" id="date" name="date">
+    <br><br>
+   <label >Gender:</label><br>
+   <input type="radio" name="gender" id="male" value="male">
+   <label for="male">Male</label><br>
+    <input type="radio" name="gender" id="female" value="female">
+   <label for="female">Female</label><br>
+    <input type="radio" name="gender" id="other" value="other">
+   <label for="other">Other</label>
+   <br><br>
+   Upload your photo:
+   <br>
+   <input type="file" name="file">
+   <br><br>
+
+   <hr>
+   <h2>Contact Information</h2>
+<label for="emailid">Email Address:</label>
+<input type="email" name="email" id="emailid" placeholder="you@email.com">
+<br><br>
+<label for="phone">Phone Number:</label>
+<input type="tel" name="phoneno" id="phone" placeholder="7635347665">
+<br><br>
+
+<label for="add">Mailing Address:</label><br>
+<textarea name="mailingadd" id="add" rows="10" cols="20" placeholder="Street Address, City, State, ZIP Code"></textarea>
+<hr>
+<h2>Academic Information</h2>
+<label for="course">Select Your Course:</label><br>
+<select name="Course" id="course">
+    <option value="" disabled selected>--Choose your course--</option>
+<option value="CSE">CSE</option>
+<option value="ME">ME</option>
+<option value="CE">CE</option>
+<option value="IT">IT</option>
+    </select>
+    <br><br>
+
+    <label>Extracurricular Interests:</label><br>
+
+    <input type="checkbox" name="Extracurricular" value="sports">
+    <label for="sports">Sports</label><br>
+
+     <input type="checkbox" name="Extracurricular" value="Music">
+    <label for="Music">Music & Arts</label><br>
+
+     <input type="checkbox" name="Extracurricular" value="tech">
+    <label for="tech">Technology Clubs</label><br>
+
+     <input type="checkbox" name="Extracurricular" value="Volunteering">
+    <label for="Volunteering">Volunteering</label>
+    <br><br>
+    <hr>
+    
+    <h2>Create Your Account </h2>
+
+    <label for="pass">Create a Password:</label>
+    <input type="password" id="pass" name="password"><br><br>
+    <label for="">Security Question:</label>
+    <select name="secquestion" id="secquestion">
+        <option value="">What was your first pet's name</option>
+    </select><br><br>
+    <label for="secu">Security Answer:</label>
+    <input type="text" id="secu" name="Security"><br><br>
+
+    <input type="checkbox" id="check">
+<label for="check">I agree to the Terms and Conditions.</label>
+
+<hr>
+<button type="submit">Register</button>
+<button type="reset">Clear Form</button>
+
+
+</form>
+</body>
+</html>
